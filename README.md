@@ -36,3 +36,7 @@ Open `http://127.0.0.1:8000/reader.html`. Stop the temporary server with Ctrl+C.
 ## Boundaries
 
 No private reasoning, internal settings, hidden metadata, or unauthorized third-party data. An annotation explains the visible exchange; it never masquerades as the original text or a hidden chain of thought. A missing message is a missing message, never an invitation to reconstruct it. The skill does not publish anything automatically.
+
+## Verification
+
+Skill validation passed. The synthetic renderer was exercised in real headless Chrome at 1440x900 and 390x844: exact text and order, note separation, inert embedded markup, no horizontal overflow, timeline navigation, and an exact downloaded JSON transcript all passed when served on loopback HTTP. Browser download via the file:// URL did not complete; use the documented local HTTP command. Mobile is emulated, not a physical phone. No actual private transcript or live site was used in these tests.
